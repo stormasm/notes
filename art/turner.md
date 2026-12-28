@@ -90,3 +90,4 @@ In the 1860s and 1870s, John Ruskin expanded his art criticism from aesthetic ju
 ### Youtube
 
 - [The Genius of Turner: Painting The Industrial Revolution](https://www.youtube.com/watch?v=QEL3w9r5WOc)
+- [The Genius Of Turner And His Groundbreaking Watercolour Paintings | Great Artists](https://www.youtube.com/watch?v=uwYnRX8GGBE)
