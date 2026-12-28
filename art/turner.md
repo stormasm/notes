@@ -87,6 +87,32 @@ In the 1860s and 1870s, John Ruskin expanded his art criticism from aesthetic ju
 
 ---
 
+### Sir Joshua Reynolds
+
+**Sir Joshua Reynolds** (1723–1792) was the founding president of Britain’s Royal Academy of Arts and the author of the *Discourses on Art*—the institutional doctrine that shaped J.M.W. Turner’s early training, career strategy, and ideas about landscape painting.
+
+Turner entered the Royal Academy Schools in December 1789 at age fourteen, while Reynolds was still president (serving until shortly before his death in 1792). Although their personal overlap was brief, Reynolds’s lectures defined the artistic environment Turner grew up inside.
+
+---
+
+### How Reynolds Shaped Turner’s Career
+
+* **The Genre Hierarchy Problem:** Reynolds’s academic theory ranked subjects by moral and intellectual weight—placing **history painting** (mythology, scripture, classical history) at the top and **landscape** near the bottom. Turner absorbed this hierarchy early and spent much of his career trying to elevate landscape painting by giving it classical, literary, and epic ambition.
+* **Idealizing Nature Over Plain Copying:** Reynolds taught that artists should select, combine, and generalize from nature rather than merely make literal or topographical copies. Turner echoed this principle—describing the landscape painter’s work as selecting, combining, and concentrating what is admirable—while often painting classical subjects and pairing exhibition works with poetic lines.
+* **Studying the Old Masters:** Reynolds urged students to study the great masters without copying them blindly. For Turner, this dialogue centered especially on seventeenth-century landscape painters such as **Claude Lorrain**, whose ideal compositions he admired deeply and sought to rival.
+* **Later Engagement Through Turner’s Lectures:** When Turner became the Royal Academy’s Professor of Perspective in 1807 (beginning lectures in 1811), he revisited Reynolds’s *Discourses*—even taking detailed notes and analyzing Reynolds’s writing in his sketchbooks as he prepared his own lectures.
+
+---
+
+### Where Turner Diverged from Reynolds
+
+While Reynolds’s *Discourses* gave Turner a framework for elevated composition and academic ambition, Turner’s practice pushed beyond Reynolds’s rules:
+
+* **Specific Observation vs. Generalization:** Reynolds was wary of getting bogged down in particular details. Turner filled hundreds of sketchbooks with exact studies of weather, light on water, boats, and geology on the spot, even as his later paintings dissolved forms into pure light and atmosphere.
+* **Elevating Atmosphere Itself:** Where Reynolds’s system prized narrative and generalized form, Turner increasingly made light, weather, and atmospheric force the true subject of his pictures—a shift that later critics like John Ruskin would defend on very different grounds.
+
+---
+
 ### Youtube
 
 - [The Genius of Turner: Painting The Industrial Revolution](https://www.youtube.com/watch?v=QEL3w9r5WOc)
