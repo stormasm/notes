@@ -113,6 +113,33 @@ While Reynolds’s *Discourses* gave Turner a framework for elevated composition
 
 ---
 
+### John Constable
+
+J.M.W. Turner (1775–1851) and John Constable (1776–1837) were born a year apart and stood together at the center of British Romantic landscape painting, yet their art, temperaments, and careers moved along distinct paths. Both elevated landscape painting to major status in Britain and rejected stale studio clichés, but Turner leaned toward dramatic light, travel, and classical ambition, while Constable focused on familiar English countryside, weather, and intimate personal observation.
+
+---
+
+### Side-by-Side Comparison
+
+| Feature | J.M.W. Turner | John Constable |
+| --- | --- | --- |
+| **Subject Focus** | Vast storms, shipwrecks, ruins, alpine peaks, industrial scenes, classical myth | Suffolk valleys, Salisbury Cathedral, Hampstead skies, familiar rural life |
+| **Mood & Scale** | Often epic, sublime, theatrical, and sweeping | Often intimate, pastoral, nostalgic, and grounded |
+| **Travel & Scope** | Traveled widely across Britain and continental Europe | Stayed mainly in southern and eastern England |
+| **Career & Status** | Early prodigy; elected Royal Academician in 1802; wealthy and fiercely independent | Slower recognition in Britain; elected Royal Academician in 1829; celebrated in France |
+
+---
+
+### How They Related in Practice and History
+
+* **Friendly Rivals at the Royal Academy:** Both exhibited at the Royal Academy of Arts and knew each other professionally. Their famous clash came in 1832 when Constable’s *Opening of Waterloo Bridge* hung beside Turner’s *Helvoetsluys*: Turner reportedly added a bright spot of vermilion buoy to his sea canvas, making Constable remark that "Turner has been here and fired a gun."
+* **Shared Push for Natural Observation:** Both broke with older, formulaic landscape habits by studying real sky, light, and weather. Constable produced hundreds of oil cloud and sky studies, while Turner filled sketchbooks with shifting light, storms, and water.
+* **Different Paths to Modernity:** Later generations—including the French Impressionists—looked back to both artists, drawing on Turner’s light and color dissolution as well as Constable’s fresh brushwork and direct study of nature.
+
+
+
+---
+
 ### Youtube
 
 - [The Genius of Turner: Painting The Industrial Revolution](https://www.youtube.com/watch?v=QEL3w9r5WOc)
